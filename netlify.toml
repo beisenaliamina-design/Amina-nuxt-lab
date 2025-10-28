@@ -1,0 +1,4 @@
+[build]
+  base = "my-web-project"
+  command = "npm run generate"
+  publish = "dist"
